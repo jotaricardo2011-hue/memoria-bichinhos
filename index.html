@@ -27,6 +27,7 @@ h1 span{color:var(--card)}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c99a10}
 .btn.b2{background:#7be3ff;box-shadow:0 6px 0 #2ba5c7}
 .btn.b3{background:#ff9bd2;box-shadow:0 6px 0 #d0509a}
+.btn.b4{background:#9cf06a;box-shadow:0 6px 0 #4fae2a}
 .btn small{display:block;font-size:14px;font-weight:700;opacity:.7}
 .topo{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:720px;margin-bottom:10px;gap:8px}
 .chip{background:#ffffff1f;border-radius:16px;padding:8px 14px;font-weight:800;font-size:18px}
@@ -65,6 +66,7 @@ h1 span{color:var(--card)}
   <button class="btn" data-pares="6">Fácil <small>12 cartas</small></button>
   <button class="btn b2" data-pares="8">Médio <small>16 cartas</small></button>
   <button class="btn b3" data-pares="10">Difícil <small>20 cartas</small></button>
+  <button class="btn b4" data-pares="12">Desafio <small>24 cartas</small></button>
 </section>
 
 <section class="tela" id="jogo">
@@ -91,7 +93,8 @@ const BICHOS=[
  ["leao","Leão"],["elefante","Elefante"],["girafa","Girafa"],["zebra","Zebra"],
  ["macaco","Macaco"],["panda","Panda"],["tigre","Tigre"],["hipopotamo","Hipopótamo"],
  ["pinguim","Pinguim"],["golfinho","Golfinho"],["coelho","Coelho"],["cachorro","Cachorro"],
- ["gato","Gato"],["vaca","Vaca"],["porco","Porco"],["raposa","Raposa"]
+ ["gato","Gato"],["vaca","Vaca"],["porco","Porco"],["raposa","Raposa"],
+ ["tartaruga","Tartaruga"],["papagaio","Papagaio"],["sapo","Sapo"],["cavalo","Cavalo"]
 ];
 const $=id=>document.getElementById(id);
 let nivel=6,abertas=[],travado=false,achados=0,jogadas=0;
